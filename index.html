@@ -1,0 +1,308 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jyoti Furnitures</title>
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<style>
+:root {
+  --green:#52634d;
+  --dark:#354832;
+  --cream:#f8f5ef;
+  --brown:#b77b57;
+  --text:#29251f;
+}
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'DM Sans',sans-serif;color:var(--text)}
+a{text-decoration:none;color:inherit}
+button{cursor:pointer;font:inherit}
+header{position:sticky;top:0;background:#fffdf9;z-index:10;padding:18px 7%;box-shadow:0 2px 12px #0000000c}
+nav{display:flex;justify-content:space-between;align-items:center}
+.logo{font:700 27px 'Playfair Display';color:var(--green)}
+nav ul{display:flex;gap:25px;list-style:none}
+nav ul a:hover{color:var(--brown)}
+.hero{display:grid;grid-template-columns:1fr 1fr;background:var(--cream);min-height:550px}
+.hero-content{padding:100px 10%}
+.hero h1{font:700 58px 'Playfair Display';line-height:1.15}
+.hero h1 span{color:var(--green)}
+.hero p{margin:20px 0;color:#777}
+.hero img{width:100%;height:100%;object-fit:cover}
+.btn{display:inline-block;background:var(--green);color:white;padding:14px 25px;border:0;margin-top:15px}
+.btn:hover{background:var(--dark)}
+section{padding:75px 7%}
+.heading{text-align:center;margin-bottom:40px}
+.heading h2{font:600 38px 'Playfair Display'}
+.heading p{color:#777;margin-top:10px}
+.categories{display:grid;grid-template-columns:repeat(6,1fr);gap:15px}
+.category{padding:25px 10px;text-align:center;border:1px solid #eee;transition:.3s}
+.category:hover{transform:translateY(-5px);box-shadow:0 10px 25px #0001}
+.category i{font-size:30px;color:var(--green);margin-bottom:12px}
+.category h3{font-size:15px}
+#shop{background:#fbfaf7}
+.filters{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:30px}
+.filter{border:1px solid #ddd;background:white;padding:9px 17px;border-radius:30px}
+.filter.active,.filter:hover{background:var(--green);color:white}
+.search{display:block;margin:0 auto 30px;padding:12px;width:min(350px,100%);border:1px solid #ddd}
+.products{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
+.product{background:white;border:1px solid #eee;overflow:hidden;transition:.3s}
+.product:hover{transform:translateY(-5px);box-shadow:0 10px 25px #0001}
+.product img{width:100%;height:220px;object-fit:cover}
+.product-info{padding:17px}
+.product-info small{color:var(--brown);text-transform:uppercase}
+.product-info h3{margin:7px 0}
+.product-info p{color:#777;font-size:13px}
+.product-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:15px}
+.price{font-weight:bold}
+.add{background:var(--green);color:white;border:0;width:35px;height:35px;border-radius:50%}
+.story{display:grid;grid-template-columns:1fr 1fr;background:var(--dark);color:white;padding:0}
+.story img{width:100%;height:100%;object-fit:cover}
+.story-content{padding:75px 10%}
+.story h2{font:600 40px 'Playfair Display';margin-bottom:20px}
+.story p{color:#ddd}
+.contact{text-align:center;background:var(--cream)}
+.contact h2{font:600 38px 'Playfair Display';margin-bottom:15px}
+footer{background:#252d23;color:white;padding:50px 7%;text-align:center}
+footer p{color:#bbb;margin:15px}
+.cart-panel{position:fixed;right:-420px;top:0;width:min(400px,100%);height:100vh;background:white;z-index:30;padding:25px;transition:.3s;display:flex;flex-direction:column}
+.cart-panel.open{right:0}
+.cart-head{display:flex;justify-content:space-between;border-bottom:1px solid #ddd;padding-bottom:15px}
+.cart-items{flex:1;overflow:auto}
+.cart-item{display:flex;gap:12px;padding:15px 0;border-bottom:1px solid #eee}
+.cart-item img{width:65px;height:65px;object-fit:cover}
+.cart-item button{padding:3px 8px}
+.overlay{position:fixed;inset:0;background:#0008;z-index:20;display:none}
+.overlay.open{display:block}
+.cart-count{background:var(--brown);color:white;border-radius:50%;padding:2px 7px;font-size:12px}
+@media(max-width:900px){
+ .categories{grid-template-columns:repeat(3,1fr)}
+ .products{grid-template-columns:repeat(2,1fr)}
+ .hero h1{font-size:43px}
+}
+@media(max-width:600px){
+ nav ul{gap:10px;font-size:11px}
+ .hero,.story{grid-template-columns:1fr}
+ .hero-content{padding:60px 8%}
+ .hero h1{font-size:42px}
+ .hero img{height:300px}
+ .categories{grid-template-columns:repeat(2,1fr)}
+ .products{grid-template-columns:1fr 1fr;gap:10px}
+ .product img{height:160px}
+ .story img{height:260px}
+ .story-content{padding:45px 8%}
+ section{padding:55px 5%}
+}
+</style>
+</head>
+<body>
+
+<header>
+<nav>
+<a class="logo" href="#home">Jyoti Furnitures</a>
+<ul>
+<li><a href="#home">Home</a></li>
+<li><a href="#categories">Categories</a></li>
+<li><a href="#shop">Products</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#contact">Contact</a></li>
+<li><a href="#" id="cartOpen"><i class="fa fa-shopping-cart"></i> <span class="cart-count" id="count">0</span></a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero" id="home">
+<div class="hero-content">
+<h1>Make Your Home <span>Beautiful</span></h1>
+<p>Discover elegant, comfortable and affordable ready-made furniture for every corner of your home.</p>
+<a href="#shop" class="btn">Explore Collection</a>
+</div>
+<img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85" alt="Beautiful living room">
+</section>
+
+<section id="categories">
+<div class="heading">
+<h2>Shop By Category</h2>
+<p>Find the perfect furniture for your home.</p>
+</div>
+<div class="categories">
+<a class="category" href="#shop" data-category="Sofa"><i class="fa fa-couch"></i><h3>Sofa</h3></a>
+<a class="category" href="#shop" data-category="Bed"><i class="fa fa-bed"></i><h3>Bed</h3></a>
+<a class="category" href="#shop" data-category="Cupboard"><i class="fa fa-door-closed"></i><h3>Cupboard</h3></a>
+<a class="category" href="#shop" data-category="Dressing"><i class="fa fa-table"></i><h3>Dressing Table</h3></a>
+<a class="category" href="#shop" data-category="Chair"><i class="fa fa-chair"></i><h3>Chair</h3></a>
+<a class="category" href="#shop" data-category="Temple"><i class="fa fa-place-of-worship"></i><h3>Wooden Temple</h3></a>
+</div>
+</section>
+
+<section id="shop">
+<div class="heading">
+<h2>Our Furniture Collection</h2>
+<p>Beautiful furniture, designed for comfortable living.</p>
+</div>
+<div class="filters">
+<button class="filter active" data-filter="All">All</button>
+<button class="filter" data-filter="Sofa">Sofa</button>
+<button class="filter" data-filter="Bed">Bed</button>
+<button class="filter" data-filter="Cupboard">Cupboard</button>
+<button class="filter" data-filter="Dressing">Dressing Table</button>
+<button class="filter" data-filter="Chair">Chair</button>
+<button class="filter" data-filter="Kitchen">Kitchen Rack</button>
+<button class="filter" data-filter="Temple">Temple</button>
+</div>
+<input class="search" id="search" placeholder="Search furniture...">
+<div class="products" id="products"></div>
+</section>
+
+<section class="story" id="about">
+<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85" alt="Home interior">
+<div class="story-content">
+<h2>Welcome to Jyoti Furnitures</h2>
+<p>We believe that furniture is more than just decoration. It creates comfort, happiness and beautiful memories. Our ready-made furniture collection is designed to make your home stylish and welcoming.</p>
+<a href="#contact" class="btn">Contact Us</a>
+</div>
+</section>
+
+<section id="contact" class="contact">
+<h2>Visit Jyoti Furnitures</h2>
+<p>Looking for beautiful furniture? Contact us today!</p>
+<a href="tel:+9779800000000" class="btn">Call Now</a>
+<a href="https://wa.me/9779800000000" class="btn">WhatsApp</a>
+</section>
+
+<footer>
+<h2 class="logo">Jyoti Furnitures</h2>
+<p>Make room for living.</p>
+<p>Phone: +977 9800000000</p>
+<p>Location: Nepal</p>
+<p>© 2026 Jyoti Furnitures. All Rights Reserved.</p>
+</footer>
+
+<div class="overlay" id="overlay"></div>
+<div class="cart-panel" id="cart">
+<div class="cart-head">
+<h2>Shopping Cart</h2>
+<button id="closeCart">✕</button>
+</div>
+<div class="cart-items" id="cartItems"></div>
+<div>
+<h3 id="total">Total: NPR 0</h3>
+<button class="btn" id="checkout">Order on WhatsApp</button>
+</div>
+</div>
+
+<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<script>
+const products=[
+{id:1,name:"Luxury Sofa Set",category:"Sofa",price:48500,image:"https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=700",desc:"Comfortable modern sofa set."},
+{id:2,name:"Wooden King Bed",category:"Bed",price:62000,image:"https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=700",desc:"Elegant wooden king-size bed."},
+{id:3,name:"Modern Cupboard",category:"Cupboard",price:28500,image:"https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=700",desc:"Spacious storage cupboard."},
+{id:4,name:"Dressing Table",category:"Dressing",price:22500,image:"https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=700",desc:"Beautiful dressing table."},
+{id:5,name:"Modern Chair",category:"Chair",price:9500,image:"https://images.unsplash.com/photo-1503602642458-232111445657?w=700",desc:"Stylish and comfortable chair."},
+{id:6,name:"Kitchen Rack",category:"Kitchen",price:12500,image:"https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=700",desc:"Space-saving kitchen rack."},
+{id:7,name:"Wooden Temple",category:"Temple",price:18500,image:"https://images.unsplash.com/photo-1603006905003-be475563bc59?w=700",desc:"Traditional wooden temple."},
+{id:8,name:"Coffee Table",category:"Table",price:7800,image:"https://images.unsplash.com/photo-1499933374294-4584851497cc?w=700",desc:"Minimal wooden coffee table."}
+];
+
+let cart=[];
+let currentFilter="All";
+
+function displayProducts(){
+const search=$("#search").val().toLowerCase();
+const filtered=products.filter(p=>
+(currentFilter==="All"||p.category===currentFilter)&&
+p.name.toLowerCase().includes(search)
+);
+$("#products").html(filtered.map(p=>`
+<div class="product">
+<img src="${p.image}" alt="${p.name}">
+<div class="product-info">
+<small>${p.category}</small>
+<h3>${p.name}</h3>
+<p>${p.desc}</p>
+<div class="product-bottom">
+<span class="price">NPR ${p.price.toLocaleString()}</span>
+<button class="add" data-id="${p.id}"><i class="fa fa-plus"></i></button>
+</div>
+</div>
+</div>`).join(""));
+}
+
+function updateCart(){
+let total=0;
+$("#cartItems").html(cart.map(item=>{
+total+=item.price*item.qty;
+return `<div class="cart-item">
+<img src="${item.image}">
+<div>
+<h4>${item.name}</h4>
+<p>NPR ${item.price.toLocaleString()}</p>
+<button data-minus="${item.id}">−</button>
+${item.qty}
+<button data-plus="${item.id}">+</button>
+</div>
+</div>`;
+}).join("")||"<p>Your cart is empty.</p>");
+$("#total").text("Total: NPR "+total.toLocaleString());
+$("#count").text(cart.reduce((s,i)=>s+i.qty,0));
+}
+
+$(document).ready(function(){
+displayProducts();
+
+$(".filter").click(function(){
+$(".filter").removeClass("active");
+$(this).addClass("active");
+currentFilter=$(this).data("filter");
+displayProducts();
+});
+
+$(".category").click(function(){
+currentFilter=$(this).data("category");
+$(".filter").removeClass("active");
+$('.filter[data-filter="'+currentFilter+'"]').addClass("active");
+displayProducts();
+});
+
+$("#search").on("input",displayProducts);
+
+$("#products").on("click",".add",function(){
+let id=Number($(this).data("id"));
+let item=cart.find(p=>p.id===id);
+if(item)item.qty++;
+else cart.push({...products.find(p=>p.id===id),qty:1});
+updateCart();
+});
+
+$("#cartItems").on("click","[data-plus]",function(){
+cart.find(p=>p.id===Number($(this).data("plus"))).qty++;
+updateCart();
+});
+
+$("#cartItems").on("click","[data-minus]",function(){
+let id=Number($(this).data("minus"));
+let item=cart.find(p=>p.id===id);
+item.qty--;
+if(item.qty<=0)cart=cart.filter(p=>p.id!==id);
+updateCart();
+});
+
+$("#cartOpen").click(function(e){
+e.preventDefault();
+$("#cart,#overlay").addClass("open");
+});
+$("#closeCart,#overlay").click(function(){
+$("#cart,#overlay").removeClass("open");
+});
+
+$("#checkout").click(function(){
+if(!cart.length){alert("Your cart is empty!");return;}
+let message="Hello Jyoti Furnitures, I want to order:\n";
+cart.forEach(p=>message+=p.name+" x "+p.qty+"\n");
+window.open("https://wa.me/9779800000000?text="+encodeURIComponent(message),"_blank");
+});
+});
+</script>
+</body>
+</html>
