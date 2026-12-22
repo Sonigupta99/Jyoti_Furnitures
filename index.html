@@ -2,334 +2,319 @@
 <html lang="en">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Jyoti Furnitures</title>
-
-
-
-<script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N5ZMM4LW"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
-  
-
-
-
-  
-
-
-
-  <script async src="https://www.googletagmanager.com/gtm.js?id=GTM-N5ZMM4LW"></script>
-<script>
-  window.dataLayer = window.dataLayer || [];
-  function gtag(){dataLayer.push(arguments);}
-  gtag('js', new Date());
-</script>
-
-
-
-
-  
-<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jyoti Furnitures – Sofa, bed, cupboard, dressing table, chair, kitchen rack & wooden temple</title>
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 56'%3E%3Cpath fill='%23e8960c' d='M24 2C30 12 42 20 42 34c0 12-8 20-18 20S6 46 6 34c0-8 5-13 9-18 1 5 4 7 6 6-1-8 0-14 3-20z'/%3E%3Cg fill='%231f3a33'%3E%3Crect x='16' y='25' width='16' height='12' rx='3.5'/%3E%3Crect x='11' y='32' width='7' height='13' rx='3'/%3E%3Crect x='30' y='32' width='7' height='13' rx='3'/%3E%3Crect x='14' y='38' width='20' height='7' rx='2'/%3E%3C/g%3E%3C/svg%3E">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Hind:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
 <style>
-:root {
-  --green:#52634d;
-  --dark:#354832;
-  --cream:#f8f5ef;
-  --brown:#b77b57;
-  --text:#29251f;
-}
-*{margin:0;padding:0;box-sizing:border-box}
+:root{--accent:#e8960c;--ink:#2a1c14;--bg:#f4f1ea;--card:#fffdf8;--green:#1f3a33;--muted:#6f6258;--line:#e2dccf;--r:18px;--head:'Fraunces',Georgia,serif}
+body.dark{--ink:#f1ebe0;--bg:#16120f;--card:#221c17;--green:#0f1d19;--muted:#a99d8f;--line:#3a3028}
+body.sans{--head:'Hind',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth}
-body{font-family:'DM Sans',sans-serif;color:var(--text)}
-a{text-decoration:none;color:inherit}
-button{cursor:pointer;font:inherit}
-header{position:sticky;top:0;background:#fffdf9;z-index:10;padding:18px 7%;box-shadow:0 2px 12px #0000000c}
-nav{display:flex;justify-content:space-between;align-items:center}
-.logo{font:700 27px 'Playfair Display';color:var(--green)}
-nav ul{display:flex;gap:25px;list-style:none}
-nav ul a:hover{color:var(--brown)}
-.hero{display:grid;grid-template-columns:1fr 1fr;background:var(--cream);min-height:550px}
-.hero-content{padding:100px 10%}
-.hero h1{font:700 58px 'Playfair Display';line-height:1.15}
-.hero h1 span{color:var(--green)}
-.hero p{margin:20px 0;color:#777}
-.hero img{width:100%;height:100%;object-fit:cover}
-.btn{display:inline-block;background:var(--green);color:white;padding:14px 25px;border:0;margin-top:15px}
-.btn:hover{background:var(--dark)}
-section{padding:75px 7%}
-.heading{text-align:center;margin-bottom:40px}
-.heading h2{font:600 38px 'Playfair Display'}
-.heading p{color:#777;margin-top:10px}
-.categories{display:grid;grid-template-columns:repeat(6,1fr);gap:15px}
-.category{padding:25px 10px;text-align:center;border:1px solid #eee;transition:.3s}
-.category:hover{transform:translateY(-5px);box-shadow:0 10px 25px #0001}
-.category i{font-size:30px;color:var(--green);margin-bottom:12px}
-.category h3{font-size:15px}
-#shop{background:#fbfaf7}
-.filters{display:flex;justify-content:center;gap:10px;flex-wrap:wrap;margin-bottom:30px}
-.filter{border:1px solid #ddd;background:white;padding:9px 17px;border-radius:30px}
-.filter.active,.filter:hover{background:var(--green);color:white}
-.search{display:block;margin:0 auto 30px;padding:12px;width:min(350px,100%);border:1px solid #ddd}
-.products{display:grid;grid-template-columns:repeat(4,1fr);gap:22px}
-.product{background:white;border:1px solid #eee;overflow:hidden;transition:.3s}
-.product:hover{transform:translateY(-5px);box-shadow:0 10px 25px #0001}
-.product img{width:100%;height:220px;object-fit:cover}
-.product-info{padding:17px}
-.product-info small{color:var(--brown);text-transform:uppercase}
-.product-info h3{margin:7px 0}
-.product-info p{color:#777;font-size:13px}
-.product-bottom{display:flex;justify-content:space-between;align-items:center;margin-top:15px}
-.price{font-weight:bold}
-.add{background:var(--green);color:white;border:0;width:35px;height:35px;border-radius:50%}
-.story{display:grid;grid-template-columns:1fr 1fr;background:var(--dark);color:white;padding:0}
-.story img{width:100%;height:100%;object-fit:cover}
-.story-content{padding:75px 10%}
-.story h2{font:600 40px 'Playfair Display';margin-bottom:20px}
-.story p{color:#ddd}
-.contact{text-align:center;background:var(--cream)}
-.contact h2{font:600 38px 'Playfair Display';margin-bottom:15px}
-footer{background:#252d23;color:white;padding:50px 7%;text-align:center}
-footer p{color:#bbb;margin:15px}
-.cart-panel{position:fixed;right:-420px;top:0;width:min(400px,100%);height:100vh;background:white;z-index:30;padding:25px;transition:.3s;display:flex;flex-direction:column}
-.cart-panel.open{right:0}
-.cart-head{display:flex;justify-content:space-between;border-bottom:1px solid #ddd;padding-bottom:15px}
-.cart-items{flex:1;overflow:auto}
-.cart-item{display:flex;gap:12px;padding:15px 0;border-bottom:1px solid #eee}
-.cart-item img{width:65px;height:65px;object-fit:cover}
-.cart-item button{padding:3px 8px}
-.overlay{position:fixed;inset:0;background:#0008;z-index:20;display:none}
-.overlay.open{display:block}
-.cart-count{background:var(--brown);color:white;border-radius:50%;padding:2px 7px;font-size:12px}
-@media(max-width:900px){
- .categories{grid-template-columns:repeat(3,1fr)}
- .products{grid-template-columns:repeat(2,1fr)}
- .hero h1{font-size:43px}
+body{font-family:'Hind',system-ui,sans-serif;background:var(--bg);color:var(--ink);line-height:1.6;transition:background .3s,color .3s}
+a{color:inherit;text-decoration:none}
+h1,h2,h3{font-family:var(--head);line-height:1.15}
+.wrap{max-width:1180px;margin:auto;padding:0 20px}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{display:flex;align-items:center;gap:10px;font-family:var(--head);font-weight:800;font-size:1.35rem}
+.lg{width:34px;height:40px;filter:drop-shadow(0 0 8px var(--accent));animation:flick 2.4s ease-in-out infinite}
+.lg .fl{fill:var(--accent)}.lg .ch{fill:var(--green)}
+.wm{display:flex;flex-direction:column;line-height:1}
+.wm b{font-size:1.5rem}
+.wm small{font-family:'Hind',sans-serif;font-weight:600;font-size:.58rem;letter-spacing:.34em;color:var(--muted);margin-top:3px}
+@keyframes flick{50%{transform:scale(.95,1.04)}}
+nav a{margin-left:22px;font-weight:500;color:var(--muted)}nav a:hover{color:var(--ink)}
+.icons{display:flex;gap:10px;align-items:center}
+.pill{border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:30px;padding:7px 14px;cursor:pointer;font:inherit;font-weight:500}
+.pill.on{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.menu-btn{display:none}
+.hero{background:var(--green);color:#f7f1e4;overflow:hidden}
+.hero .wrap{display:grid;grid-template-columns:1fr 1.05fr;gap:40px;align-items:center;min-height:580px;padding-top:50px;padding-bottom:50px}
+.hero h1{font-size:clamp(2.3rem,5vw,4.1rem);font-weight:800}
+.hero p{max-width:470px;margin:18px 0 28px;color:#d6d0c0;font-size:1.1rem}
+.btn{display:inline-block;background:var(--accent);color:#1d1409;padding:13px 26px;border-radius:40px;border:0;cursor:pointer;font:inherit;font-weight:600;transition:transform .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.ghost{background:transparent;color:inherit;border:1.5px solid currentColor;margin-left:10px}
+.facts{display:flex;gap:34px;margin-top:34px;flex-wrap:wrap}
+.facts b{display:block;font-family:var(--head);font-size:1.5rem;color:var(--accent)}
+.facts small{color:#c9c2b0}
+.collage{display:grid;grid-template-columns:1.2fr 1fr;grid-template-rows:1fr 1fr;gap:14px;height:470px}
+.collage img{width:100%;height:100%;object-fit:cover;border-radius:var(--r);box-shadow:0 18px 40px rgba(0,0,0,.35)}
+.collage img:first-child{grid-row:1/3}
+section{padding:76px 0}
+.title{display:flex;justify-content:space-between;align-items:end;gap:20px;flex-wrap:wrap;margin-bottom:28px}
+.title h2{font-size:clamp(1.8rem,3.5vw,2.6rem)}
+.title p{color:var(--muted);max-width:420px}
+.tools{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:26px;align-items:center}
+.tools input{flex:1;min-width:200px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:30px;padding:9px 18px;font:inherit}
+#cats{display:flex;gap:8px;flex-wrap:wrap;width:100%}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(260px,1fr));gap:22px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--r);overflow:hidden;display:flex;flex-direction:column;transition:box-shadow .25s,transform .25s}
+.card:hover{box-shadow:0 14px 34px rgba(40,25,10,.18);transform:translateY(-4px)}
+.pic{aspect-ratio:1/1;position:relative;cursor:zoom-in;overflow:hidden;background:var(--line)}
+.pic img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .5s}
+.card:hover .pic img{transform:scale(1.05)}
+.heart{position:absolute;right:10px;top:8px;background:rgba(0,0,0,.35);border:0;width:36px;height:36px;border-radius:50%;font-size:1.2rem;cursor:pointer;color:#fff}
+.heart.on{color:#ff5b73}
+.info{padding:14px 18px 18px;display:flex;flex-direction:column;gap:4px;flex:1}
+.info small{color:var(--muted)}.info h3{font-size:1.15rem}
+.row{display:flex;gap:8px;margin-top:auto;padding-top:12px}
+.mini{background:var(--ink);color:var(--bg);border:0;border-radius:30px;padding:8px 16px;cursor:pointer;font:inherit;font-size:.9rem}
+.pr{font-weight:600;font-size:1.15rem;color:var(--accent);margin-top:6px}
+.mini.alt{background:transparent;color:var(--ink);border:1px solid var(--line)}
+.empty{grid-column:1/-1;text-align:center;color:var(--muted);padding:40px}
+.how{background:var(--accent);color:#1d1409}
+.how .wrap{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;padding-top:22px;padding-bottom:22px}
+.how b{display:block;font-family:var(--head);font-size:1.1rem}
+.how span{font-size:.95rem}
+.map{border:0;width:100%;height:300px;border-radius:var(--r);margin-top:16px;background:var(--line)}
+.cta{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.cta .btn{margin:0}.btn.wa{background:#25d366;color:#06240f}.btn.call{color:var(--ink)}
+#wafab{position:fixed;left:18px;bottom:18px;z-index:40;background:#25d366;color:#06240f;font-weight:600;border-radius:40px;padding:13px 20px;box-shadow:0 8px 22px rgba(0,0,0,.3)}
+.steps{list-style:none;padding:0;display:grid;gap:14px;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:38px 1fr;column-gap:14px}
+.steps li::before{content:counter(s);grid-row:1/3;width:38px;height:38px;border-radius:50%;background:var(--accent);color:#1d1409;display:grid;place-items:center;font-weight:600}
+.steps span{color:var(--muted)}
+.why{background:var(--green);color:#f1ebdc}
+.why .grid{grid-template-columns:repeat(auto-fit,minmax(220px,1fr))}
+.why .box{border-left:3px solid var(--accent);padding:4px 0 4px 18px}
+.why p{color:#cfc8b6}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:start}
+form{display:grid;gap:12px}
+form input,form textarea,form select{width:100%;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:12px;padding:12px 14px;font:inherit}
+footer{background:#120d0a;color:#b9ae9c;padding:30px 0;text-align:center;font-size:.92rem}
+.modal{position:fixed;inset:0;background:rgba(10,6,3,.7);display:none;place-items:center;z-index:50;padding:16px}
+.modal.open{display:grid}
+.mbox{background:var(--card);border-radius:var(--r);max-width:860px;width:100%;max-height:92vh;display:grid;grid-template-columns:1.2fr 1fr;overflow:hidden;position:relative}
+.mbox img{width:100%;height:100%;max-height:92vh;object-fit:contain;background:#14100d}
+.mbody{padding:28px;display:flex;flex-direction:column;gap:10px;justify-content:center}
+.x{position:absolute;right:12px;top:6px;background:rgba(0,0,0,.4);color:#fff;border:0;width:34px;height:34px;border-radius:50%;font-size:1.4rem;cursor:pointer;z-index:2}
+#toast{position:fixed;bottom:24px;left:50%;transform:translate(-50%,90px);background:var(--ink);color:var(--bg);padding:11px 22px;border-radius:30px;z-index:70;transition:transform .3s;max-width:90vw;text-align:center}
+#toast.show{transform:translate(-50%,0)}
+#fab{position:fixed;right:18px;bottom:18px;z-index:40;width:54px;height:54px;border-radius:50%;border:0;background:var(--accent);font-size:1.5rem;cursor:pointer;box-shadow:0 8px 22px rgba(0,0,0,.3)}
+#panel{position:fixed;right:18px;bottom:84px;z-index:40;width:270px;background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:18px;display:none;box-shadow:0 14px 40px rgba(0,0,0,.25)}
+#panel.open{display:block}
+#panel h4{font-family:var(--head)}
+#panel label{display:block;font-size:.88rem;color:var(--muted);margin:12px 0 6px}
+.sw{display:flex;gap:8px}.sw i{width:30px;height:30px;border-radius:50%;cursor:pointer;border:3px solid var(--card);box-shadow:0 0 0 1px var(--line)}
+.sw i.on{box-shadow:0 0 0 2px var(--ink)}
+.seg{display:flex;gap:6px}.seg button{flex:1}
+@media(max-width:820px){
+ .hero .wrap,.two,.mbox{grid-template-columns:1fr}.collage{height:300px}.mbox img{max-height:50vh}
+ .menu-btn{display:inline-block}
+ nav{display:none;position:absolute;top:68px;left:0;right:0;background:var(--bg);border-bottom:1px solid var(--line);padding:10px 20px}
+ nav.open{display:block}nav a{display:block;margin:0;padding:10px 0}
 }
-@media(max-width:600px){
- nav ul{gap:10px;font-size:11px}
- .hero,.story{grid-template-columns:1fr}
- .hero-content{padding:60px 8%}
- .hero h1{font-size:42px}
- .hero img{height:300px}
- .categories{grid-template-columns:repeat(2,1fr)}
- .products{grid-template-columns:1fr 1fr;gap:10px}
- .product img{height:160px}
- .story img{height:260px}
- .story-content{padding:45px 8%}
- section{padding:55px 5%}
-}
+@media(prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}}
 </style>
 </head>
 <body>
+<header><div class="wrap nav">
+  <a href="#top" class="logo"><svg class="lg" viewBox="0 0 48 56" aria-hidden="true"><path class="fl" d="M24 2C30 12 42 20 42 34c0 12-8 20-18 20S6 46 6 34c0-8 5-13 9-18 1 5 4 7 6 6-1-8 0-14 3-20z"/><rect class="ch" x="16" y="25" width="16" height="12" rx="3.5"/><rect class="ch" x="11" y="32" width="7" height="13" rx="3"/><rect class="ch" x="30" y="32" width="7" height="13" rx="3"/><rect class="ch" x="14" y="38" width="20" height="7" rx="2"/><rect class="ch" x="14" y="45" width="4" height="5" rx="1"/><rect class="ch" x="30" y="45" width="4" height="5" rx="1"/></svg><span class="wm"><b>Jyoti</b><small>FURNITURES</small></span></a>
+  <nav id="nav"><a href="#shop">Ready-made</a><a href="#custom">Custom made</a><a href="#why">Why Jyoti</a><a href="#contact">Contact</a></nav>
+  <div class="icons"><button class="pill" id="wishBtn" title="Saved items">♥ <span id="wc">0</span></button><button class="pill menu-btn" id="mb" aria-label="Menu">☰</button></div>
+</div></header>
 
-<header>
-<nav>
-<a class="logo" href="#home">Jyoti Furnitures</a>
-<ul>
-<li><a href="#home">Home</a></li>
-<li><a href="#categories">Categories</a></li>
-<li><a href="#shop">Products</a></li>
-<li><a href="#about">About</a></li>
-<li><a href="#contact">Contact</a></li>
-<li><a href="#" id="cartOpen"><i class="fa fa-shopping-cart"></i> <span class="cart-count" id="count">0</span></a></li>
-</ul>
-</nav>
-</header>
+<main id="top">
+<div class="hero"><div class="wrap">
+  <div>
+    <h1>Furniture that makes a house feel like home.</h1>
+    <p>Choose from ready-made sofas, beds, cupboards, dressing tables, chairs, dining sets, kitchen racks and wooden temples, or give us your own design and we will make it for you.</p>
+    <a class="btn" href="#shop">See our furniture</a><a class="btn ghost" href="#custom">Make my own design</a>
+    <div class="facts"><div><b>34</b><small>Designs to choose from</small></div><div><b>8</b><small>Furniture categories</small></div><div><b>Ready + Custom</b><small>Both made by us</small></div></div>
+  </div>
+  <div class="collage"><img src="images/15.jpg" alt="Designer storage bed"><img src="images/29.jpg" alt="Carved teak sofa"><img src="images/33.jpg" alt="Wooden temple"></div>
+</div></div>
 
-<section class="hero" id="home">
-<div class="hero-content">
-<h1>Make Your Home <span>Beautiful</span></h1>
-<p>Discover elegant, comfortable and affordable ready-made furniture for every corner of your home.</p>
-<a href="#shop" class="btn">Explore Collection</a>
-</div>
-<img src="https://images.unsplash.com/photo-1600210492486-724fe5c67fb0?auto=format&fit=crop&w=1200&q=85" alt="Beautiful living room">
-</section>
+<div class="how"><div class="wrap">
+  <div><b>Visit our shop</b><span>Open every day, Monday to Sunday, in Shivaraj, Kapilvastu.</span></div>
+  <div><b>Order on WhatsApp</b><span>Browse here, message us and get it delivered.</span></div>
+  <div><b>Ready-made or custom</b><span>Take a ready piece or give us your own design.</span></div>
+</div></div>
 
-<section id="categories">
-<div class="heading">
-<h2>Shop By Category</h2>
-<p>Find the perfect furniture for your home.</p>
-</div>
-<div class="categories">
-<a class="category" href="#shop" data-category="Sofa"><i class="fa fa-couch"></i><h3>Sofa</h3></a>
-<a class="category" href="#shop" data-category="Bed"><i class="fa fa-bed"></i><h3>Bed</h3></a>
-<a class="category" href="#shop" data-category="Cupboard"><i class="fa fa-door-closed"></i><h3>Cupboard</h3></a>
-<a class="category" href="#shop" data-category="Dressing"><i class="fa fa-table"></i><h3>Dressing Table</h3></a>
-<a class="category" href="#shop" data-category="Chair"><i class="fa fa-chair"></i><h3>Chair</h3></a>
-<a class="category" href="#shop" data-category="Temple"><i class="fa fa-place-of-worship"></i><h3>Wooden Temple</h3></a>
-</div>
-</section>
+<section id="shop"><div class="wrap">
+  <div class="title"><h2>Ready-made collection</h2><p>These are ready-made. Tap any photo to see it larger, or ask us to customize it. Prices are approximate and may change with wood, size and finish.</p></div>
+  <div class="tools"><input id="q" type="search" placeholder="Search sofa, bed, temple…" aria-label="Search furniture"><div id="cats"></div></div>
+  <div class="grid" id="grid"></div>
+</div></section>
 
-<section id="shop">
-<div class="heading">
-<h2>Our Furniture Collection</h2>
-<p>Beautiful furniture, designed for comfortable living.</p>
-</div>
-<div class="filters">
-<button class="filter active" data-filter="All">All</button>
-<button class="filter" data-filter="Sofa">Sofa</button>
-<button class="filter" data-filter="Bed">Bed</button>
-<button class="filter" data-filter="Cupboard">Cupboard</button>
-<button class="filter" data-filter="Dressing">Dressing Table</button>
-<button class="filter" data-filter="Chair">Chair</button>
-<button class="filter" data-filter="Kitchen">Kitchen Rack</button>
-<button class="filter" data-filter="Temple">Temple</button>
-</div>
-<input class="search" id="search" placeholder="Search furniture...">
-<div class="products" id="products"></div>
-</section>
+<section id="custom" style="background:var(--card);border-block:1px solid var(--line)"><div class="wrap two">
+  <div>
+    <h2 style="font-size:clamp(1.8rem,3.5vw,2.6rem);margin-bottom:12px">Have your own design? We will make it.</h2>
+    <p style="color:var(--muted);margin-bottom:20px">Jyoti Furnitures sells ready-made pieces and also builds custom furniture to your photo, sketch or measurements. Any item above can be changed in size, wood, colour or finish.</p>
+    <ol class="steps">
+      <li><b>Send your idea</b><span>A photo, sketch or the size of your space.</span></li>
+      <li><b>We confirm the details</b><span>Wood, size, finish, price and delivery time.</span></li>
+      <li><b>We build it</b><span>Made in our workshop and checked before it leaves.</span></li>
+      <li><b>Delivered and fitted</b><span>We bring it home and set it up for you.</span></li>
+    </ol>
+  </div>
+  <form id="cf">
+    <h3 style="font-size:1.4rem">Request a custom piece</h3>
+    <input id="cn" placeholder="Your name" required><input id="cp" placeholder="Phone number" required>
+    <select id="ct" aria-label="Furniture type"><option>Sofa</option><option>Bed</option><option>Cupboard</option><option>Dressing table</option><option>Chair</option><option>Dining set</option><option>Kitchen rack</option><option>Wooden temple</option><option>Something else</option></select>
+    <input id="cs" placeholder="Size (for example 6 ft x 5 ft)"><input id="cw" placeholder="Wood, colour or finish you want">
+    <textarea id="cd" rows="3" placeholder="Describe your design. You can send a photo on WhatsApp after this."></textarea>
+    <button class="btn" type="submit">Send custom request on WhatsApp</button>
+  </form>
+</div></section>
 
-<section class="story" id="about">
-<img src="https://images.unsplash.com/photo-1600607687939-ce8a6c25118c?auto=format&fit=crop&w=1000&q=85" alt="Home interior">
-<div class="story-content">
-<h2>Welcome to Jyoti Furnitures</h2>
-<p>We believe that furniture is more than just decoration. It creates comfort, happiness and beautiful memories. Our ready-made furniture collection is designed to make your home stylish and welcoming.</p>
-<a href="#contact" class="btn">Contact Us</a>
-</div>
-</section>
+<section class="why" id="why"><div class="wrap">
+  <div class="title"><h2>Why families choose Jyoti</h2></div>
+  <div class="grid">
+    <div class="box"><h3>Well-seasoned wood</h3><p>Dried and treated timber, so doors close and joints stay tight for years.</p></div>
+    <div class="box"><h3>Fair prices</h3><p>Direct from the maker to your home, with no extra middlemen.</p></div>
+    <div class="box"><h3>Delivered and fitted</h3><p>We carry it in, set it up and take the packing away.</p></div>
+    <div class="box"><h3>Made to your size</h3><p>Need a different length, colour or finish? We can adjust any design.</p></div>
+  </div>
+</div></section>
 
-<section id="contact" class="contact">
-<h2>Visit Jyoti Furnitures</h2>
-<p>Looking for beautiful furniture? Contact us today!</p>
-<a href="tel:+9779800000000" class="btn">Call Now</a>
-<a href="https://wa.me/9779800000000" class="btn">WhatsApp</a>
-</section>
+<section id="contact"><div class="wrap two">
+  <div><h2 style="font-size:2.2rem;margin-bottom:14px">Visit or message us</h2>
+    <p style="color:var(--muted);margin-bottom:14px">Tell us what you are looking for and we will reply with the price, size and delivery time.</p>
+    <p><b>Phone / WhatsApp:</b> <a href="tel:+9779817521140">9817521140</a>, <a href="tel:+9779814497366">9814497366</a><br><b>Showroom:</b> Jyoti Furnitures, Shivaraj Municipality, Kapilvastu, Lumbini Province, Nepal<br><b>Shop with us:</b> in our showroom or online (WhatsApp order, delivery on request)<br><b>Open:</b> Monday to Sunday, every day</p>
+    <div class="cta"><a class="btn wa" target="_blank" rel="noopener" href="https://wa.me/9779817521140?text=Hello%20Jyoti%20Furnitures">Chat on WhatsApp</a><a class="btn ghost call" href="tel:+9779817521140">Call now</a><a class="btn ghost call" target="_blank" rel="noopener" href="https://www.google.com/maps/search/?api=1&query=Shivaraj+Municipality+Kapilvastu+Nepal">Visit our shop</a></div>
+    <iframe class="map" title="Jyoti Furnitures location" loading="lazy" referrerpolicy="no-referrer-when-downgrade" src="https://www.google.com/maps?q=Shivaraj+Municipality,+Kapilvastu,+Lumbini+Province,+Nepal&output=embed"></iframe>
+  </div>
+  <form id="f"><h3 style="font-size:1.4rem">Ask about ready-made items</h3>
+    <input id="n" placeholder="Your name" required><input id="p" placeholder="Phone number" required>
+    <select id="i" aria-label="Item"></select><textarea id="m" rows="3" placeholder="Message (size, colour, delivery place)"></textarea>
+    <button class="btn" type="submit">Send enquiry on WhatsApp</button>
+  </form>
+</div></section>
+</main>
 
-<footer>
-<h2 class="logo">Jyoti Furnitures</h2>
-<p>Make room for living.</p>
-<p>Phone: +977 9800000000</p>
-<p>Location: Nepal</p>
-<p>© 2026 Jyoti Furnitures. All Rights Reserved.</p>
-</footer>
+<footer><div class="logo" style="justify-content:center;color:#f1ebdc;margin-bottom:10px"><svg class="lg" viewBox="0 0 48 56" aria-hidden="true"><path class="fl" d="M24 2C30 12 42 20 42 34c0 12-8 20-18 20S6 46 6 34c0-8 5-13 9-18 1 5 4 7 6 6-1-8 0-14 3-20z"/><rect class="ch" x="16" y="25" width="16" height="12" rx="3.5"/><rect class="ch" x="11" y="32" width="7" height="13" rx="3"/><rect class="ch" x="30" y="32" width="7" height="13" rx="3"/><rect class="ch" x="14" y="38" width="20" height="7" rx="2"/><rect class="ch" x="14" y="45" width="4" height="5" rx="1"/><rect class="ch" x="30" y="45" width="4" height="5" rx="1"/></svg><span class="wm"><b>Jyoti</b><small>FURNITURES</small></span></div>© <span id="yr"></span> Jyoti Furnitures · Shivaraj, Kapilvastu, Lumbini Province, Nepal · Open Monday to Sunday · 9817521140 · 9814497366</footer>
 
-<div class="overlay" id="overlay"></div>
-<div class="cart-panel" id="cart">
-<div class="cart-head">
-<h2>Shopping Cart</h2>
-<button id="closeCart">✕</button>
-</div>
-<div class="cart-items" id="cartItems"></div>
-<div>
-<h3 id="total">Total: NPR 0</h3>
-<button class="btn" id="checkout">Order on WhatsApp</button>
-</div>
-</div>
+<div class="modal" id="modal"><div class="mbox"><button class="x" aria-label="Close">×</button><img id="mp" alt=""><div class="mbody" id="mb2"></div></div></div>
 
-<script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+<a id="wafab" target="_blank" rel="noopener" href="https://wa.me/9779817521140?text=Hello%20Jyoti%20Furnitures">WhatsApp us</a>
+<button id="fab" aria-label="Customize theme" title="Customize theme">🎨</button>
+<div id="panel">
+  <h4>Customize theme</h4>
+  <label>Accent colour</label><div class="sw" id="sw"></div>
+  <label>Mode</label><div class="seg"><button class="pill" data-mode="light">Light</button><button class="pill" data-mode="dark">Dark</button></div>
+  <label>Headline font</label><div class="seg"><button class="pill" data-font="serif">Serif</button><button class="pill" data-font="sans">Sans</button></div>
+  <label>Card corners</label><input type="range" id="rad" min="4" max="30" value="18" style="width:100%">
+  <button class="pill" id="reset" style="margin-top:14px;width:100%">Reset</button>
+</div>
+<div id="toast"></div>
+
 <script>
-const products=[
-{id:1,name:"Luxury Sofa Set",category:"Sofa",price:48500,image:"https://images.unsplash.com/photo-1555041469-a586c61ea9bc?w=700",desc:"Comfortable modern sofa set."},
-{id:2,name:"Wooden King Bed",category:"Bed",price:62000,image:"https://images.unsplash.com/photo-1505693416388-ac5ce068fe85?w=700",desc:"Elegant wooden king-size bed."},
-{id:3,name:"Modern Cupboard",category:"Cupboard",price:28500,image:"https://images.unsplash.com/photo-1595428774223-ef52624120d2?w=700",desc:"Spacious storage cupboard."},
-{id:4,name:"Dressing Table",category:"Dressing",price:22500,image:"https://images.unsplash.com/photo-1618221195710-dd6b41faaea6?w=700",desc:"Beautiful dressing table."},
-{id:5,name:"Modern Chair",category:"Chair",price:9500,image:"https://images.unsplash.com/photo-1503602642458-232111445657?w=700",desc:"Stylish and comfortable chair."},
-{id:6,name:"Kitchen Rack",category:"Kitchen",price:12500,image:"https://images.unsplash.com/photo-1556911220-e15b29be8c8f?w=700",desc:"Space-saving kitchen rack."},
-{id:7,name:"Wooden Temple",category:"Temple",price:18500,image:"https://images.unsplash.com/photo-1603006905003-be475563bc59?w=700",desc:"Traditional wooden temple."},
-{id:8,name:"Coffee Table",category:"Table",price:7800,image:"https://images.unsplash.com/photo-1499933374294-4584851497cc?w=700",desc:"Minimal wooden coffee table."}
-];
+var IMG={};for(var k=0;k<=38;k++){IMG[k]="images/"+k+".jpg"}
+$(function(){
+  /* [photo id, name, category, description] */
+  var P=[
+   [29,"Carved peacock sofa","Sofa","Hand-carved teak frame with soft cream cushions."],
+   [27,"Wooden-frame 3-seater sofa","Sofa","Blue cushions on a slim wooden frame, with a matching table."],
+   [28,"Sofa set with armchairs","Sofa","A 3-seater and two armchairs for a full living room."],
+   [23,"L-shape corner sofa","Sofa","Grey corner sofa with a footstool for big families."],
+   [24,"Premium corner sofa set","Sofa","Rose-grey corner sofa with centre table and stools."],
+   [32,"Classic wooden living set","Sofa","Sofa and chairs with a wooden coffee table."],
+   [15,"Designer storage bed","Bed","Lit headboard, side tables and storage under the bed."],
+   [16,"Box storage bed","Bed","Clean modern bed with side tables and a large box."],
+   [20,"Tufted royal bed","Bed","Cushioned headboard and footboard with gold detail."],
+   [21,"Royal bed with side table","Bed","Dark carved frame, cream tufting and a matching side table."],
+   [30,"Carved teak bed","Bed","Carved wooden frame with a blue cushioned headboard."],
+   [11,"Full-wall wardrobe","Cupboard","Floor-to-ceiling wooden doors with long handles."],
+   [12,"Wardrobe with mirror and dresser","Cupboard","Built-in cupboard with a mirror and drawers."],
+   [13,"Wardrobe with hanging space","Cupboard","Hanging rail, shelves and drawers in one unit."],
+   [14,"Glass-finish black wardrobe","Cupboard","Glossy black doors with gold line design."],
+   [17,"Single-door mirror wardrobe","Cupboard","Compact cupboard with mirror and hanging space."],
+   [0,"Dresser with tall mirror","Dressing table","Slim mirror, open shelves and two drawers."],
+   [1,"Round LED mirror dressing table","Dressing table","Lit round mirror, drawers, shelves and a cushioned stool."],
+   [3,"Carved oval mirror dressing table","Dressing table","Hand-carved mirror frame with drawers and cabinet."],
+   [5,"Carved royal armchair","Chair","Wheel-carved back with a soft cream seat."],
+   [8,"Victorian accent chair","Chair","Gold-toned carving with a damask seat."],
+   [10,"Teak armchair","Chair","Angled wooden arms and a cushioned seat."],
+   [26,"Black carved armchair","Chair","Carved jali sides with turned legs."],
+   [6,"Log-style lounge chairs","Chair","Chunky wooden lounge chairs with cane backs."],
+   [2,"6-seater dining set","Dining set","Dark wood chairs with a carved glass-top table."],
+   [4,"Oak dining table with chairs","Dining set","Light wood table with four cushioned chairs."],
+   [7,"Carved-back dining set","Dining set","Sheesham table with jali-carved chair backs."],
+   [18,"Kitchen and crockery cabinet","Kitchen rack","Glass doors, drawers and a wide top for storage."],
+   [22,"Kitchen island cabinet","Kitchen rack","Closed storage with a durable work top."],
+   [33,"Teak wall temple","Wooden temple","Pillared wall mandir with a lotus-carved base."],
+   [34,"Standing wooden mandir","Wooden temple","Jali sides, pointed top and a drawer for pooja items."],
+   [35,"Large mandir with Om panel","Wooden temple","Backlit Om panel, shelves and drawers below."],
+   [36,"Lotus-carved wall mandir","Wooden temple","Glossy wall temple with leaf-cut side lights."],
+   [37,"White mandir with drawers","Wooden temple","Carved white arch with wooden drawers underneath."]
+  ];
+  var PR={"29":"Rs. 95,000","27":"Rs. 55,000","28":"Rs. 85,000","23":"Rs. 75,000","24":"Rs. 95,000","32":"Rs. 1,10,000","15":"Rs. 1,05,000","16":"Rs. 75,000","20":"Rs. 85,000","21":"Rs. 1,15,000","30":"Rs. 90,000","11":"Rs. 1,50,000","12":"Rs. 95,000","13":"Rs. 70,000","14":"Rs. 85,000","17":"Rs. 28,000","0":"Rs. 35,000","1":"Rs. 55,000","3":"Rs. 75,000","5":"Rs. 45,000","8":"Rs. 28,000","10":"Rs. 12,000","26":"Rs. 25,000","6":"Rs. 45,000 (pair)","2":"Rs. 95,000","4":"Rs. 65,000","7":"Rs. 85,000","18":"Rs. 32,000","22":"Rs. 38,000","33":"Rs. 22,000","34":"Rs. 28,000","35":"Rs. 85,000","36":"Rs. 14,000","37":"Rs. 65,000"};
+  P.forEach(function(p){p[4]=PR[p[0]]});
+  var ph="9779817521140",cur="All",wish=[];
+  var cats=["All"];P.forEach(function(p){if(cats.indexOf(p[2])<0)cats.push(p[2])});
+  var toast=function(t){$("#toast").text(t).addClass("show");clearTimeout(toast.t);toast.t=setTimeout(function(){$("#toast").removeClass("show")},2300)};
+  var save=function(v){try{localStorage.setItem("jf-theme",v)}catch(e){}},load=function(){try{return localStorage.getItem("jf-theme")}catch(e){return null}};
+  var priceTxt=function(p){return p[4]||"Ask for price"};
+  cats.forEach(function(c){var n=c=="All"?P.length:P.filter(function(p){return p[2]==c}).length;
+    $("#cats").append('<button class="pill'+(c=="All"?" on":"")+'" data-c="'+c+'">'+c+' ('+n+')</button>')});
+  $("#i").append('<option value="">Item you are interested in</option>');
+  P.forEach(function(p){$("#i").append($("<option>").text(p[1]))});
 
-let cart=[];
-let currentFilter="All";
+  function render(){
+    var q=$("#q").val().toLowerCase();
+    var h=P.map(function(p,i){return{p:p,i:i}}).filter(function(o){
+      return(cur=="All"||o.p[2]==cur)&&(o.p[1]+" "+o.p[2]).toLowerCase().indexOf(q)>-1}).map(function(o){
+      var p=o.p,w=wish.indexOf(o.i)>-1;
+      return '<article class="card"><div class="pic" data-i="'+o.i+'"><img loading="lazy" src="'+IMG[p[0]]+'" alt="'+p[1]+'">'+
+      '<button class="heart'+(w?' on':'')+'" data-i="'+o.i+'" aria-label="Save">'+(w?'♥':'♡')+'</button></div>'+
+      '<div class="info"><small>'+p[2]+'</small><h3>'+p[1]+'</h3><small>'+p[3]+'</small>'+
+      '<p class="pr">'+priceTxt(p)+'</p><div class="row"><button class="mini" data-i="'+o.i+'">View</button><button class="mini alt ask" data-i="'+o.i+'">Ask on WhatsApp</button></div></div></article>'}).join("");
+    $("#grid").html(h||'<p class="empty">No furniture matches that search. Try another word or choose All.</p>');
+    $("#wc").text(wish.length);
+  }
+  render();
+  var wa=function(p){return "https://wa.me/"+ph+"?text="+encodeURIComponent("Hello Jyoti Furnitures, please confirm the price and availability of: "+p[1])};
 
-function displayProducts(){
-const search=$("#search").val().toLowerCase();
-const filtered=products.filter(p=>
-(currentFilter==="All"||p.category===currentFilter)&&
-p.name.toLowerCase().includes(search)
-);
-$("#products").html(filtered.map(p=>`
-<div class="product">
-<img src="${p.image}" alt="${p.name}">
-<div class="product-info">
-<small>${p.category}</small>
-<h3>${p.name}</h3>
-<p>${p.desc}</p>
-<div class="product-bottom">
-<span class="price">NPR ${p.price.toLocaleString()}</span>
-<button class="add" data-id="${p.id}"><i class="fa fa-plus"></i></button>
-</div>
-</div>
-</div>`).join(""));
-}
+  $("#cats").on("click","button",function(){cur=$(this).data("c");$("#cats button").removeClass("on");$(this).addClass("on");render()});
+  $("#q").on("input",render);
+  $("#grid").on("click",".heart",function(e){e.stopPropagation();var i=+$(this).data("i"),k=wish.indexOf(i);
+    k>-1?wish.splice(k,1):wish.push(i);toast(k>-1?"Removed from saved":"Saved: "+P[i][1]);render()});
+  $("#grid").on("click",".pic,.mini:not(.ask)",function(){view(+$(this).data("i"))});
+  $("#grid").on("click",".ask",function(){window.open(wa(P[+$(this).data("i")]),"_blank")});
+  $("#wishBtn").click(function(){wish.length?toast("Saved: "+wish.map(function(i){return P[i][1]}).join(", ")):toast("Tap ♡ on any photo to save it")});
 
-function updateCart(){
-let total=0;
-$("#cartItems").html(cart.map(item=>{
-total+=item.price*item.qty;
-return `<div class="cart-item">
-<img src="${item.image}">
-<div>
-<h4>${item.name}</h4>
-<p>NPR ${item.price.toLocaleString()}</p>
-<button data-minus="${item.id}">−</button>
-${item.qty}
-<button data-plus="${item.id}">+</button>
-</div>
-</div>`;
-}).join("")||"<p>Your cart is empty.</p>");
-$("#total").text("Total: NPR "+total.toLocaleString());
-$("#count").text(cart.reduce((s,i)=>s+i.qty,0));
-}
+  function view(i){var p=P[i];
+    $("#mp").attr({src:IMG[p[0]],alt:p[1]});
+    $("#mb2").html('<small>'+p[2]+'</small><h2 style="font-size:1.6rem">'+p[1]+'</h2><p>'+p[3]+'</p><p><b>'+priceTxt(p)+'</b></p>'+
+      '<p style="color:var(--muted)">Want a different size, wood or finish? We can customize this design.</p><div><a class="btn" target="_blank" rel="noopener" href="'+wa(p)+'">Order on WhatsApp</a> <button class="btn ghost cust" data-i="'+i+'" style="margin-left:0">Customize this</button></div>');
+    $("#modal").addClass("open")}
+  $("#modal").on("click",function(e){if(e.target==this||$(e.target).hasClass("x"))$(this).removeClass("open")});
+  $(document).on("keydown",function(e){if(e.key=="Escape"){$("#modal").removeClass("open");$("#panel").removeClass("open")}});
 
-$(document).ready(function(){
-displayProducts();
+  $("#mb2").on("click",".cust",function(){var p=P[+$(this).data("i")];$("#modal").removeClass("open");
+    $("#ct").val(p[2]).val()||$("#ct").val("Something else");$("#cd").val("I like your design: "+p[1]+". I want it customized: ");
+    document.getElementById("custom").scrollIntoView({behavior:"smooth"});toast("Tell us what to change")});
+  $("#cf").on("submit",function(e){e.preventDefault();
+    var t="Hello Jyoti Furnitures, I want a CUSTOM-MADE piece. Name: "+$("#cn").val()+" ("+$("#cp").val()+"). Type: "+$("#ct").val()+". Size: "+($("#cs").val()||"not decided")+". Wood/finish: "+($("#cw").val()||"not decided")+". Details: "+$("#cd").val()+" (I will send photos here.)";
+    window.open("https://wa.me/"+ph+"?text="+encodeURIComponent(t),"_blank");toast("Opening WhatsApp…")});
+  $("#f").on("submit",function(e){e.preventDefault();
+    var t="Hello Jyoti Furnitures, I am "+$("#n").val()+" ("+$("#p").val()+"). Item: "+($("#i").val()||"not sure yet")+". "+$("#m").val();
+    window.open("https://wa.me/"+ph+"?text="+encodeURIComponent(t),"_blank");toast("Opening WhatsApp…")});
+  $("#mb").click(function(){$("#nav").toggleClass("open")});$("#nav a").click(function(){$("#nav").removeClass("open")});
+  $("#yr").text(new Date().getFullYear());
 
-$(".filter").click(function(){
-$(".filter").removeClass("active");
-$(this).addClass("active");
-currentFilter=$(this).data("filter");
-displayProducts();
-});
-
-$(".category").click(function(){
-currentFilter=$(this).data("category");
-$(".filter").removeClass("active");
-$('.filter[data-filter="'+currentFilter+'"]').addClass("active");
-displayProducts();
-});
-
-$("#search").on("input",displayProducts);
-
-$("#products").on("click",".add",function(){
-let id=Number($(this).data("id"));
-let item=cart.find(p=>p.id===id);
-if(item)item.qty++;
-else cart.push({...products.find(p=>p.id===id),qty:1});
-updateCart();
-});
-
-$("#cartItems").on("click","[data-plus]",function(){
-cart.find(p=>p.id===Number($(this).data("plus"))).qty++;
-updateCart();
-});
-
-$("#cartItems").on("click","[data-minus]",function(){
-let id=Number($(this).data("minus"));
-let item=cart.find(p=>p.id===id);
-item.qty--;
-if(item.qty<=0)cart=cart.filter(p=>p.id!==id);
-updateCart();
-});
-
-$("#cartOpen").click(function(e){
-e.preventDefault();
-$("#cart,#overlay").addClass("open");
-});
-$("#closeCart,#overlay").click(function(){
-$("#cart,#overlay").removeClass("open");
-});
-
-$("#checkout").click(function(){
-if(!cart.length){alert("Your cart is empty!");return;}
-let message="Hello Jyoti Furnitures, I want to order:\n";
-cart.forEach(p=>message+=p.name+" x "+p.qty+"\n");
-window.open("https://wa.me/9779800000000?text="+encodeURIComponent(message),"_blank");
-});
+  var cols=["#e8960c","#c2410c","#0f766e","#7c3aed","#be185d"];
+  cols.forEach(function(c){$("#sw").append('<i data-c="'+c+'" style="background:'+c+'"></i>')});
+  var T={c:cols[0],m:"light",f:"serif",r:18};
+  function apply(){var s=document.documentElement.style;s.setProperty("--accent",T.c);s.setProperty("--r",T.r+"px");
+    $("body").toggleClass("dark",T.m=="dark").toggleClass("sans",T.f=="sans");
+    $("#sw i").removeClass("on").filter('[data-c="'+T.c+'"]').addClass("on");
+    $("[data-mode]").removeClass("on").filter('[data-mode="'+T.m+'"]').addClass("on");
+    $("[data-font]").removeClass("on").filter('[data-font="'+T.f+'"]').addClass("on");$("#rad").val(T.r);save(JSON.stringify(T))}
+  try{var s=JSON.parse(load());if(s)T=$.extend(T,s)}catch(e){}
+  apply();
+  $("#fab").click(function(){$("#panel").toggleClass("open")});
+  $("#sw").on("click","i",function(){T.c=$(this).data("c");apply()});
+  $("[data-mode]").click(function(){T.m=$(this).data("mode");apply()});
+  $("[data-font]").click(function(){T.f=$(this).data("font");apply()});
+  $("#rad").on("input",function(){T.r=+this.value;apply()});
+  $("#reset").click(function(){T={c:cols[0],m:"light",f:"serif",r:18};apply();toast("Theme reset")});
 });
 </script>
 </body>
