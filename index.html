@@ -4,6 +4,11 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Jyoti Furnitures – Sofa, bed, cupboard, dressing table, chair, kitchen rack & wooden temple</title>
+<!--
+  PHOTOS: this page loads photos named 0.jpg, 1.jpg ... 37.jpg (from images.zip).
+  Upload them to GitHub in a folder called "images" (images/15.jpg ...) next to this index.html.
+  If the files sit next to index.html with no folder, that works too.
+-->
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 48 56'%3E%3Cpath fill='%23e8960c' d='M24 2C30 12 42 20 42 34c0 12-8 20-18 20S6 46 6 34c0-8 5-13 9-18 1 5 4 7 6 6-1-8 0-14 3-20z'/%3E%3Cg fill='%231f3a33'%3E%3Crect x='16' y='25' width='16' height='12' rx='3.5'/%3E%3Crect x='11' y='32' width='7' height='13' rx='3'/%3E%3Crect x='30' y='32' width='7' height='13' rx='3'/%3E%3Crect x='14' y='38' width='20' height='7' rx='2'/%3E%3C/g%3E%3C/svg%3E">
 <link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;800&family=Hind:wght@400;500;600&display=swap" rel="stylesheet">
 <script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
@@ -127,7 +132,7 @@ footer{background:#120d0a;color:#b9ae9c;padding:30px 0;text-align:center;font-si
     <a class="btn" href="#shop">See our furniture</a><a class="btn ghost" href="#custom">Make my own design</a>
     <div class="facts"><div><b>34</b><small>Designs to choose from</small></div><div><b>8</b><small>Furniture categories</small></div><div><b>Ready + Custom</b><small>Both made by us</small></div></div>
   </div>
-  <div class="collage"><img src="images/15.jpg" alt="Designer storage bed"><img src="images/29.jpg" alt="Carved teak sofa"><img src="images/33.jpg" alt="Wooden temple"></div>
+  <div class="collage"><img data-id="15" src="images/15.jpg" alt="Designer storage bed"><img data-id="29" src="images/29.jpg" alt="Carved teak sofa"><img data-id="33" src="images/33.jpg" alt="Wooden temple"></div>
 </div></div>
 
 <div class="how"><div class="wrap">
@@ -205,7 +210,15 @@ footer{background:#120d0a;color:#b9ae9c;padding:30px 0;text-align:center;font-si
 <div id="toast"></div>
 
 <script>
-var IMG={};for(var k=0;k<=38;k++){IMG[k]="images/"+k+".jpg"}
+/* Photo loader: tries several places, so photos show whether they are in "images/" or next to index.html */
+var PATHS=["images/{id}.jpg","{id}.jpg","images/{id}.jpeg","{id}.jpeg","assets/{id}.jpg","img/{id}.jpg"];
+var NOPIC="data:image/svg+xml,"+encodeURIComponent('<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400"><rect width="400" height="400" fill="#e2dccf"/><text x="200" y="205" font-size="22" text-anchor="middle" fill="#6f6258" font-family="sans-serif">Photo coming soon</text></svg>');
+var IMG={};for(var k=0;k<=38;k++){IMG[k]=PATHS[0].replace("{id}",k)}
+document.addEventListener("error",function(e){var t=e.target;if(!t||t.tagName!="IMG")return;
+  var id=t.getAttribute("data-id");if(id===null||t.src===NOPIC){return}
+  var n=(+t.getAttribute("data-try")||0)+1;t.setAttribute("data-try",n);
+  t.src=n<PATHS.length?PATHS[n].replace("{id}",id):NOPIC},true);
+
 $(function(){
   /* [photo id, name, category, description] */
   var P=[
@@ -261,7 +274,7 @@ $(function(){
     var h=P.map(function(p,i){return{p:p,i:i}}).filter(function(o){
       return(cur=="All"||o.p[2]==cur)&&(o.p[1]+" "+o.p[2]).toLowerCase().indexOf(q)>-1}).map(function(o){
       var p=o.p,w=wish.indexOf(o.i)>-1;
-      return '<article class="card"><div class="pic" data-i="'+o.i+'"><img loading="lazy" src="'+IMG[p[0]]+'" alt="'+p[1]+'">'+
+      return '<article class="card"><div class="pic" data-i="'+o.i+'"><img loading="lazy" data-id="'+p[0]+'" src="'+IMG[p[0]]+'" alt="'+p[1]+'">'+
       '<button class="heart'+(w?' on':'')+'" data-i="'+o.i+'" aria-label="Save">'+(w?'♥':'♡')+'</button></div>'+
       '<div class="info"><small>'+p[2]+'</small><h3>'+p[1]+'</h3><small>'+p[3]+'</small>'+
       '<p class="pr">'+priceTxt(p)+'</p><div class="row"><button class="mini" data-i="'+o.i+'">View</button><button class="mini alt ask" data-i="'+o.i+'">Ask on WhatsApp</button></div></div></article>'}).join("");
@@ -280,7 +293,7 @@ $(function(){
   $("#wishBtn").click(function(){wish.length?toast("Saved: "+wish.map(function(i){return P[i][1]}).join(", ")):toast("Tap ♡ on any photo to save it")});
 
   function view(i){var p=P[i];
-    $("#mp").attr({src:IMG[p[0]],alt:p[1]});
+    $("#mp").attr({"data-id":p[0],"data-try":0,src:IMG[p[0]],alt:p[1]});
     $("#mb2").html('<small>'+p[2]+'</small><h2 style="font-size:1.6rem">'+p[1]+'</h2><p>'+p[3]+'</p><p><b>'+priceTxt(p)+'</b></p>'+
       '<p style="color:var(--muted)">Want a different size, wood or finish? We can customize this design.</p><div><a class="btn" target="_blank" rel="noopener" href="'+wa(p)+'">Order on WhatsApp</a> <button class="btn ghost cust" data-i="'+i+'" style="margin-left:0">Customize this</button></div>');
     $("#modal").addClass("open")}
