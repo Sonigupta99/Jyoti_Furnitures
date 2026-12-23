@@ -1,81 +1,113 @@
 <!DOCTYPE html>
-<html lang="en">
-<head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>College Project</title>
-  <style>
-    * { box-sizing: border-box; margin: 0; padding: 0; }
-    body {
-      font-family: Arial, sans-serif;
-      background: #f5f5f5;
-      color: #222;
-      padding: 24px;
-    }
-    header {
-      text-align: center;
-      margin-bottom: 24px;
-    }
-    .gallery {
-      display: grid;
-      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
-      gap: 16px;
-      max-width: 1200px;
-      margin: 0 auto;
-    }
-    .card {
-      background: #fff;
-      padding: 10px;
-      border-radius: 8px;
-      box-shadow: 0 2px 8px rgba(0, 0, 0, 0.08);
-    }
-    .card img {
-      width: 100%;
-      height: 200px;
-      object-fit: cover;
-      border-radius: 6px;
-      display: block;
-    }
-    .card p {
-      margin-top: 8px;
-      font-size: 14px;
-      text-align: center;
-      color: #555;
-    }
-  </style>
-</head>
-<body>
-  <header>
-    <h1>College Project Gallery</h1>
-    <p>All project photos loaded from the GitHub <code>images</code> folder</p>
-  </header>
+<html lang="en"><head><meta charset="UTF-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Jyoti Furnitures | Shivaraj, Kapilvastu</title>
+<link href="https://fonts.googleapis.com/css2?family=Rozha+One&family=Mukta:wght@400;600&display=swap" rel="stylesheet">
+<style>
+:root{--wood:#4a2012;--teak:#a85a22;--brass:#e0ab45;--leaf:#1f4d3a;--bg:#fbf8f3}
+*{margin:0;padding:0;box-sizing:border-box}html{scroll-behavior:smooth}
+body{font:16px/1.6 Mukta,sans-serif;background:var(--bg);color:#2b1a12}
+h1,h2,.brand b{font-family:'Rozha One',serif;font-weight:400;line-height:1.2}
+a{color:inherit;text-decoration:none}
+nav{position:sticky;top:0;z-index:9;background:var(--wood);color:#fff;display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;padding:10px 5%}
+.brand{display:flex;gap:10px;align-items:center}.brand b{font-size:1.4rem;color:var(--brass)}
+.links a{margin-left:14px}
+.hero{display:flex;flex-wrap:wrap;gap:40px;align-items:center;padding:48px 5%;background:var(--leaf);color:#fff}
+.hero>div{flex:1 1 300px}.hero h1{font-size:clamp(2.2rem,6vw,4rem);margin-bottom:14px}
+.arch{flex:1 1 280px;width:100%;max-width:420px;aspect-ratio:4/5;object-fit:cover;border-radius:999px 999px 8px 8px;border:6px solid var(--brass);margin:auto}
+.btn{display:inline-block;margin:16px 8px 0 0;padding:10px 22px;border:0;border-radius:30px;background:var(--brass);color:var(--wood);font:600 1rem Mukta;cursor:pointer}
+.wa{background:#1fa855;color:#fff}
+section{padding:48px 5%}h2{font-size:2rem;color:var(--wood);margin-bottom:12px}
+.filters{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0 24px}
+.filters button{padding:7px 16px;border:2px solid var(--teak);background:none;border-radius:30px;font:600 .95rem Mukta;color:var(--wood);cursor:pointer}
+.filters button.on{background:var(--wood);border-color:var(--wood);color:#fff}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(250px,1fr));gap:22px}
+.card{background:#fff;border:1px solid #eadfd0;border-radius:14px;overflow:hidden}
+.card img{width:100%;height:290px;object-fit:contain;background:#f1e9dd}
+.card div{padding:14px}.price{font-weight:600;color:var(--teak)}
+.custom{background:#f3e6d2}
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:30px}
+iframe{width:100%;height:320px;border:0;border-radius:14px}
+footer{background:var(--wood);color:#fff;text-align:center;padding:28px}
+.float{position:fixed;right:16px;bottom:16px;z-index:10}
+</style></head><body>
 
-  <main id="gallery" class="gallery"></main>
+<nav><a href="#" class="brand">
+<svg viewBox="0 0 64 64" width="48" height="48"><path d="M8 60V30C8 16 24 14 32 3c8 11 24 13 24 27v30z" fill="#4a2012" stroke="#e0ab45" stroke-width="3"/><path d="M32 18c9 10 8 20 0 22-8-2-9-12 0-22z" fill="#f6b73c"/><path d="M17 43h30c-2 9-9 11-15 11s-13-2-15-11z" fill="#e0ab45"/></svg>
+<b>Jyoti Furnitures</b></a>
+<div class="links"><a href="#products">Products</a><a href="#custom">Custom made</a><a href="#contact">Contact</a></div></nav>
 
-  <script>
-    const totalPhotos = 1001; // Change this to match your actual number of photos
-    const folder = './images/';
-    const extension = '.jpg'; // Change to '.png' or '.jpeg' if needed
-    const gallery = document.getElementById('gallery');
+<header class="hero"><div><h1>Furniture for your home, made your way</h1>
+<p>Readymade and custom-made furniture at reasonable prices. Bring your design and we will build it. Buy online or at our shop in Shivaraj, Kapilvastu.</p>
+<a class="btn" href="#products">See products</a> <a class="btn wa" data-wa="Namaste, I want to ask about furniture.">Chat on WhatsApp</a></div>
+<img class="arch" src="1000388295.jpg" alt="Carved teak sofa"></header>
 
-    const fragment = document.createDocumentFragment();
-    for (let i = 1; i <= totalPhotos; i++) {
-      const card = document.createElement('div');
-      card.className = 'card';
+<section id="products"><h2>Our products</h2><p>Reasonable prices in Nepali rupees (NPR).</p>
+<div class="filters"></div><div class="grid"></div>
+<p>Prices are approximate. The final price depends on wood, size and design.</p></section>
 
-      const img = document.createElement('img');
-      img.src = ${folder}photo${i}${extension};
-      img.alt = Photo ${i};
-      img.loading = 'lazy';
+<section id="custom" class="custom"><h2>Made to your order</h2>
+<p>We have readymade furniture, and we also make furniture for each customer. Tell us your design, size, wood and colour on WhatsApp Messenger, or visit our shop.</p>
+<a class="btn wa" data-wa="Namaste, I want custom furniture. My design idea is: ">Send your design</a></section>
 
-      const caption = document.createElement('p');
-      caption.textContent = Photo ${i};
+<section id="contact"><h2>Visit or contact us</h2><div class="info"><div>
+<p><b>Address:</b> Shivaraj Municipality, Kapilvastu, Lumbini Province, Nepal</p>
+<p><b>Open:</b> Monday to Sunday, 9 AM to 6 PM</p>
+<p><b>Mobile:</b> <a href="tel:+9779817521140">9817521140</a>, <a href="tel:+9779814497366">9814497366</a></p>
+<p><b>Shopping:</b> online and offline</p>
+<a class="btn wa" data-wa="Namaste!">WhatsApp 9817521140</a>
+<a class="btn wa" target="_blank" href="https://wa.me/9779814497366">WhatsApp 9814497366</a>
+<a class="btn" target="_blank" href="https://www.google.com/maps/dir/?api=1&destination=Shivaraj+Municipality+Kapilvastu+Nepal">Get directions</a></div>
+<iframe title="Map" src="https://maps.google.com/maps?q=Shivaraj+Municipality,+Kapilvastu,+Nepal&z=13&output=embed"></iframe></div></section>
 
-      card.appendChild(img);
-      card.appendChild(caption);
-      fragment.appendChild(card);
-    }
-    gallery.appendChild(fragment);
-  </script>
-</body>
-</html>
+<footer>Jyoti Furnitures, Shivaraj, Kapilvastu</footer>
+<a class="btn wa float" data-wa="Namaste!">WhatsApp</a>
+
+<script src="https://cdnjs.cloudflare.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+<script>
+// category | name | price | photo file
+const items=`
+sofa|L-shape corner sofa|65,000|297.jpg
+sofa|Corner sofa set with stools|95,000|296.png
+sofa|Carved peacock sofa|75,000|295.jpg
+sofa|Wooden 3-seater sofa|42,000|293.jpg
+sofa|Curved-arm sofa set|68,000|292.jpg
+bed|Carved bed with blue cushion|85,000|307.jpg
+bed|Royal carved king bed|95,000|310.jpg
+bed|White and gold royal bed|90,000|309.jpg
+bed|LED storage bed|80,000|312.jpg
+bed|Modern box bed|55,000|311.jpg
+cupboard|Full-wall wardrobe|1,10,000|316.jpg
+cupboard|Glossy 3-door wardrobe|48,000|317.jpg
+cupboard|Wardrobe with mirror unit|65,000|315.jpg
+cupboard|Open-shelf wardrobe|58,000|314.jpg
+cupboard|2-door mirror wardrobe|22,000|313.jpg
+dressing|Carved oval dressing table|35,000|329.jpg
+dressing|Modern mirror with shelves|18,000|327.jpg
+dressing|LED dressing table with stool|38,000|326.jpg
+dining|Glass-top 6-seater|65,000|325.jpg
+dining|Lattice wood 6-seater|55,000|324.jpg
+chair|Carved sun-wheel chair|18,000|322.jpg
+chair|Simple wooden armchair|6,500|320.jpg
+chair|Royal cushioned chair|16,000|319.jpg
+chair|Black jali armchair|12,000|294.jpg
+chair|Pebble lounge chair|24,000|321.jpg
+kitchen|Kitchen storage sideboard|18,000|306.jpg
+kitchen|Kitchen counter cabinet|22,000|304.jpg
+temple|Lotus wall temple|9,500|288.jpg
+temple|Teak wall temple|11,000|287.jpg
+temple|Jali floor temple|18,000|286.png
+temple|LED Om temple|55,000|284.jpg
+temple|White carved mandir|75,000|283.jpg`.trim().split('\n').map(r=>r.split('|'));
+const cats={all:'All',sofa:'Sofa',bed:'Bed',cupboard:'Cupboard',dressing:'Dressing table',dining:'Dining set',chair:'Chair',kitchen:'Kitchen rack',temple:'Wooden temple'};
+const wa=m=>'https://wa.me/9779817521140?text='+encodeURIComponent(m);
+$(function(){
+  $.each(cats,(k,v)=>$('<button>').text(v).attr('data-c',k).toggleClass('on',k=='all').appendTo('.filters'));
+  items.forEach(([c,n,p,f])=>$('.grid').append(<article class="card" data-c="${c}"><img src="1000388${f}" alt="${n}" loading="lazy"><div><h3>${n}</h3><p class="price">From NPR ${p}</p><a class="btn wa" target="_blank" href="${wa('Namaste, I am interested in: '+n)}">Order on WhatsApp</a></div></article>));
+  $('.filters').on('click','button',function(){
+    $(this).addClass('on').siblings().removeClass('on');
+    const c=$(this).data('c');
+    $('.card').hide().filter((i,e)=>c=='all'||e.dataset.c==c).fadeIn(250);
+  });
+  $('[data-wa]').each(function(){$(this).attr({href:wa($(this).data('wa')),target:'_blank'})});
+});
+</script></body></html>
